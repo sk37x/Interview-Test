@@ -8,6 +8,10 @@ public class UserRoleMappingModel
 {
     [Key, DatabaseGenerated(DatabaseGeneratedOption.Identity)]
     public Guid UserRoleMappingId { get; set; }
+    public Guid UserId { get; set; }
+
+    public int RoleId { get; set; }
+
     [ForeignKey("UserId")]
     public UserModel User { get; set; }
     [ForeignKey("RoleId")]

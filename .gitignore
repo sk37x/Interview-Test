@@ -4,3 +4,6 @@ Interview-Test\Interview-Test.GatewayApi\bin
 Interview-Test\Interview-Test.GatewayApi\obj
 Interview-Test\Interview-Test.Infrastructure\bin
 Interview-Test\Interview-Test.Infrastructure\obj
+
+.vs/
+Interview-Test/Interview-Test.Client/node_modules/*

@@ -1,1 +1,53 @@
-﻿<p>todo</p>
+﻿<div>
+    <a [routerLink]="['/users']">&#8592; Back to Users</a>
+    <h1>User Detail</h1>
+    <div class="block-detail">
+        <h3>Name: John Doe</h3>
+        <div class='grid gap-1'>
+            <div>
+                <span class='font-bold mr-5'>ID:</span><span>{{userId}}</span>
+            </div>
+            <div>
+                <span class='font-bold mr-5'>UserId:</span><span>{{userDetail?.userId}}</span>
+            </div>
+            <div>
+                <span class='font-bold mr-5'>Username:</span><span>{{userDetail?.username}}</span  >
+            </div>
+            <div>
+                <span class='font-bold mr-5'>Age:</span><span>{{userDetail?.age ?? 'N/A'}}</span>
+            </div>
+        </div>
+    </div>
+    <div>
+        <h4>Roles ({{userDetail?.roles.length ?? ''}})</h4>
+        <table class="table">
+            <thead>
+                <th>#</th>
+                <th>Role ID</th>
+                <th>Role Name</th>
+            </thead>
+            <tbody>
+                <tr *ngFor="let role of userDetail?.roles; let i = index">
+                    <td>{{i + 1}}</td>
+                    <td>{{role?.roleId}}</td>
+                    <td>{{role?.roleName}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div>
+        <h4>Permission ({{userDetail?.permissions.length ?? ''}})</h4>
+        <table class="table">
+            <thead>
+                <th>#</th>
+                <th>Permission</th>
+            </thead>
+            <tbody>
+                <tr *ngFor="let permission of userDetail?.permissions; let i = index">
+                    <td>{{ i + 1}}</td>
+                    <td>{{ permission }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div> 

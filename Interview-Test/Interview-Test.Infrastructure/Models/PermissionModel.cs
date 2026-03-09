@@ -9,8 +9,11 @@ public class PermissionModel
     [Key, DatabaseGenerated(DatabaseGeneratedOption.Identity)]
     public long PermissionId { get; set; }
     [Required]
-    [Column(TypeName = "text")]
+    [Column(TypeName = "varchar(100)")]
     public string Permission { get; set; }
     [ForeignKey("RoleId")]
+    public int RoleId { get; set; }
+
+    [ForeignKey(nameof(RoleId))]
     public RoleModel Role { get; set; }
 }

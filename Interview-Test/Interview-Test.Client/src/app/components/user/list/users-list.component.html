@@ -1,1 +1,36 @@
-﻿<p>todo</p>
+﻿<div>
+    <h1>Users</h1>
+    <input type="search" placeholder="Search by id, userId, username, name" [(ngModel)]="searchTerm" class="input" />
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>userId</th>
+                <th>Username</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>#Roles</th>
+                <th>#Permissions</th>
+                <th>Detail</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngIf="filteredUsers.length === 0">
+                <td colspan="7" class='text-center'>No data</td>
+            </tr>
+
+            <tr *ngFor="let user of filteredUsers">
+                <td>{{ user.userId }}</td>
+                <td>{{ user.username }}</td>
+                <td>{{ user.name }}</td>
+                <td>{{ user.age ?? '-' }}</td>
+                <td>{{ user.roles }}</td>
+                <td>{{ user.permissions }}</td>
+                <td>
+                    <a [routerLink]="['/users', user.id]" rel="noopener noreferrer">View</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+

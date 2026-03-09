@@ -1,0 +1,15 @@
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.deps.json
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.runtimeconfig.json
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.dll
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\bin\Debug\net8.0\Interview-Test.Infrastructure.pdb
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.csproj.AssemblyReference.cache
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.AssemblyInfoInputs.cache
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.AssemblyInfo.cs
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.csproj.CoreCompileInputs.cache
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.sourcelink.json
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.dll
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\refint\Interview-Test.Infrastructure.dll
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.pdb
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\Interview-Test.Infrastructure.genruntimeconfig.cache
+C:\zDATA\_work_private\Interview-Test\Interview-Test\Interview-Test.Infrastructure\obj\Debug\net8.0\ref\Interview-Test.Infrastructure.dll

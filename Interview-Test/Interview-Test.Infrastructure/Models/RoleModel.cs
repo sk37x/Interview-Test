@@ -8,7 +8,7 @@ namespace Interview_Test.Models;
 public class RoleModel
 {
     [Required]
-    [Key, DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+    [Key]
     public int RoleId { get; set; }
     [Required]
     [Column(TypeName = "varchar(100)")]
